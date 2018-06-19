@@ -1,4 +1,4 @@
-#Contributing code changes to  Microfocus Jenkins Automation Plugin ALM Octane
+# Contributing code changes
 
 Any pull request opened to the Microfocus Jenkins Automation Plugin ALM Octane part must follow the following rules:
 
