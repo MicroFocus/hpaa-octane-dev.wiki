@@ -13,5 +13,5 @@ bullet - [Description (JIRA-# defect/user story Octane-#)](Link to jira issue)
 ### Code style
 The code should be complaint with the following code style:
 
-Any new functions should be documented
-Any new file /class should contain copyright notice + class documentation (general purpose and usages)
+- Any new functions should be documented
+- Any new file /class should contain copyright notice + class documentation (general purpose and usages)
